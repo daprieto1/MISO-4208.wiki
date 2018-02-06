@@ -9,7 +9,16 @@ Creación del repositorio de trabajo en [GitHub](https://github.com/daprieto1/MI
 ***
 
 # 5 de Febrero
-Selección y consolidación de las aplicaciones web que se van a trabajar durante el semestre. La selección fue la siguiente:
+1. Selección y consolidación de las aplicaciones web que se van a trabajar durante el semestre. La selección fue la siguiente:
+
+| Tipo | Nombre | repositorio |  
+|--|--|--|
+| Web | uhabits | https://github.com/iSoron/uhabits/tree/dev/android-base |
+| Móvil | k9Mail | https://github.com/k9mail/k-9 |
+| Móvil | Codango | https://github.com/andela/codango |
+
+2. Se envió el formulario de Google con los datos. 
+
 
 
 

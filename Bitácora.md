@@ -1,13 +1,3 @@
-# 24 de Enero
-Conformación del equipo de trabajo
-* Diego Prieto
-* Paula Castellanos 
-* Alfonso
-
-Creación del repositorio de trabajo en [GitHub](https://github.com/daprieto1/MISO-4208)
-
-***
-
 # 5 de Febrero
 1. Selección y consolidación de las aplicaciones web que se van a trabajar durante el semestre. La selección fue la siguiente:
 
@@ -18,6 +8,16 @@ Creación del repositorio de trabajo en [GitHub](https://github.com/daprieto1/MI
 | Móvil | Codango | https://github.com/andela/codango |
 
 2. Se envió el formulario de Google con los datos. 
+
+*** 
+
+# 24 de Enero
+Conformación del equipo de trabajo
+* Diego Prieto
+* Paula Castellanos 
+* Alfonso
+
+Creación del repositorio de trabajo en [GitHub](https://github.com/daprieto1/MISO-4208)
 
 
 

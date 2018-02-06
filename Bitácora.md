@@ -3,9 +3,9 @@
 
 | Tipo | Nombre | repositorio |  
 |--|--|--|
-| Web | uhabits | https://github.com/iSoron/uhabits/tree/dev/android-base |
+|  Móvil | uhabits | https://github.com/iSoron/uhabits/tree/dev/android-base |
 | Móvil | k9Mail | https://github.com/k9mail/k-9 |
-| Móvil | Codango | https://github.com/andela/codango |
+| Web | Codango | https://github.com/andela/codango |
 
 2. Se envió el formulario de Google con los datos. 
 

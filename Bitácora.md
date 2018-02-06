@@ -8,3 +8,8 @@ Creación del repositorio de trabajo en [GitHub](https://github.com/daprieto1/MI
 
 ***
 
+# 5 de Febrero
+Selección y consolidación de las aplicaciones web que se van a trabajar durante el semestre. La selección fue la siguiente:
+
+
+

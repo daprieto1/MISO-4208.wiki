@@ -15,6 +15,15 @@
 
 ## Niveles y tipos de pruebas
 
+### Aplicación Web
+
+**Nivel Sistema**
+Dado que vamos a construir el sistema completo de la aplicación web (servidores, base de datos, aplicación web etc.) con el fin de simular el comportamiento completo del ERP en un ambiente de producción realizaremos pruebas sobre el nivel de sistema.
+
+Dentro de los tipos de pruebas que realizaremos dentro de este módulo se encuentran:
+* Manual: En la fase exploratoria.
+* Funcional: Probando los casos de uso seleccionados.
+
 ## Infraestructura de pruebas
 
 ### Dolibarr Aplicación Web
@@ -23,4 +32,3 @@
 
 ### Aplicaciones Móviles
 * Instalar los APK's en los dispositivos propios de los miembros del equipo.
-* Usar los emuladores provistos por **Android Studio** y desplegar el APK de las aplicaciones allí.

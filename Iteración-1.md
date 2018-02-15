@@ -1,3 +1,4 @@
+
 # Estrategía de Pruebas
 
 ## Objetivos
@@ -18,16 +19,18 @@
 ### Aplicación Web
 
 **Nivel Sistema**
+
 Dado que vamos a construir el sistema completo de la aplicación web (servidores, base de datos, aplicación web etc.) con el fin de simular el comportamiento completo del ERP en un ambiente de producción realizaremos pruebas sobre el nivel de sistema.
 
 Dentro de los tipos de pruebas que realizaremos dentro de este módulo se encuentran:
 * Manual: En la fase exploratoria.
 * Funcional: Probando los casos de uso seleccionados.
+* Automática: Se ejecutaran casos de uso de forma automatizada soportados sobre la herramienta desarrollada durante el curso.
 
 ## Infraestructura de pruebas
 
 ### Dolibarr Aplicación Web
-* Crear cueanta en Amazon Web Services para usar el Free Trier desplegando maquinas **small** virtuales Ubuntu Server.
+* Crear cueanta en Amazon Web Services para usar el Free Trier desplegando maquinas virtuales **small** Ubuntu Server.
 * Usar los demos que ofrece Dolibarr por 15 días a través de su portal [Dolibarr Demos](https://www.dolibarr.org/onlinedemo)
 
 ### Aplicaciones Móviles

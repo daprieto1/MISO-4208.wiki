@@ -1,3 +1,5 @@
+# 14 de Febrero 
+### Definición del alcance de la iteración 1, el cual se puede encontrar en la página [Iteración 1](https://github.com/daprieto1/MISO-4208/wiki/Iteraci%C3%B3n-1)
 # 5 de Febrero
 1. Selección y consolidación de las aplicaciones web que se van a trabajar durante el semestre. La selección fue la siguiente:
 

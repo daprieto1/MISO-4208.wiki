@@ -48,7 +48,3 @@ Dentro de los tipos de pruebas que realizaremos dentro de este módulo se encuen
 * 100 dolares en Amazon (free tier) 
 * Máquinas personales de los integrantes del equipo
 
-
- El tiempo invertido por cada desarrollador debe ser de 6 horas a la seman, para un total de 18 horas. El 50% de ese tiempo sera para el diseño y el 50% restate será la implementación. 
-
-Adicionalmente se tendran 3 horas por desarrollador de manera semanal, para aprender y apropier nuevos frameworks y técnicas.

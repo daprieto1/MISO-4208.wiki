@@ -15,6 +15,7 @@
 * Seleccionar los casos de uso que se van a automatizar por medio de la herramienta de automatización.
 * Realizar el diseño de arquitectura de la herramienta de automatización
 * Relizar un MVC de la herramienta de automatización
+* Medir y evaluar la aplicación web con Google Lighthouse 
 
 ## Niveles y tipos de pruebas
 
@@ -37,3 +38,17 @@ Dentro de los tipos de pruebas que realizaremos dentro de este módulo se encuen
 
 ### Aplicaciones Móviles
 * Instalar los APK's en los dispositivos propios de los miembros del equipo.
+
+## Presupuesto 
+* Se cuenta con un equipo de ingenieros los cuales cuentan con una disponibilidad semanal de 9 horas para la implementación del proyecto. Estas horas estarán distribuidades de la siguiente manera:
+   * 3 horas de capacitación semanal de cada uno de los integrantes del equipo 
+   * 1 horas de planeación 
+   * 5 horas realizando la ejecución de las actividades planeadas   
+* Total de horas invertidas en la iteración 1 54 horas.
+* 100 dolares en Amazon (free tier) 
+* Máquinas personales de los integrantes del equipo
+
+
+ El tiempo invertido por cada desarrollador debe ser de 6 horas a la seman, para un total de 18 horas. El 50% de ese tiempo sera para el diseño y el 50% restate será la implementación. 
+
+Adicionalmente se tendran 3 horas por desarrollador de manera semanal, para aprender y apropier nuevos frameworks y técnicas.

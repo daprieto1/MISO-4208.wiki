@@ -1,3 +1,10 @@
+# 17 de Febrero 
+* Refinamiento de la estratégia de pruebas usando los comentarios recibidos a través de padlet
+* Definición de actividades de cada uno de los integrantes del equipo 
+   * Alfonso: Revisión de K9Mail
+   * Diego: Revisión de la aplicación web Dolibarr
+   * Paula: Revisión de UHabits 
+
 # 14 de Febrero 
 ### Definición del alcance de la iteración 1, el cual se puede encontrar en la página [Iteración 1](https://github.com/daprieto1/MISO-4208/wiki/Iteraci%C3%B3n-1)
 # 5 de Febrero
@@ -7,7 +14,7 @@
 |--|--|--|
 |  Móvil | uhabits | https://github.com/iSoron/uhabits/tree/dev/android-base |
 | Móvil | k9Mail | https://github.com/k9mail/k-9 |
-| Web | Codango | https://github.com/andela/codango |
+| Web | Dolibarr | https://www.dolibarr.es/ |
 
 2. Se envió el formulario de Google con los datos. 
 

@@ -13,6 +13,8 @@
 * Realizar pruebas exploratorias sobre la aplicación Web y Móviles.
 * Definir cuales son los principales casos de uso de cada aplicación.
 * Seleccionar los casos de uso que se van a automatizar por medio de la herramienta de automatización.
+* Realizar el diseño de arquitectura de la herramienta de automatización
+* Relizar un MVC de la herramienta de automatización
 
 ## Niveles y tipos de pruebas
 

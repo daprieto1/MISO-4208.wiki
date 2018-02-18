@@ -1,6 +1,10 @@
 # Arquitectura de Dolibarr
 
 ## Modelo de Despliegue
+
+
+![](https://raw.githubusercontent.com/daprieto1/MISO-4208/master/diagrams/DolibarrDeployDiagram.png)
+
 ## Bases de Datos soportadas
 
 De momento solamente soporta la base de datos MySQL. Ha sido diseñado para funcionar con la más amplia gama de servidores o hosts posible. Así Dolibarr funciona con todas las configuraciones de PHP y no requiere ningún módulo PHP específico o complementario.

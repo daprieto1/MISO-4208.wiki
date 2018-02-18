@@ -2,7 +2,6 @@
 
 ## Modelo de Despliegue
 
-
 ![](https://raw.githubusercontent.com/daprieto1/MISO-4208/master/diagrams/DolibarrDeployDiagram.png)
 
 ## Bases de Datos soportadas

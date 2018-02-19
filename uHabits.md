@@ -1,13 +1,13 @@
-#[uHabits](https://github.com/iSoron/uhabits)
+# [uHabits](https://github.com/iSoron/uhabits)
 Aplicación móvil que ayuda a las personas a crear y mantener sus habitos.
 
-##Detalle técnico
+## Detalle técnico
 * La aplicación se encuentra desarrollada en java para sistemas operativos Android 4.0.3 o superiores. 
 * El código se encuentra bajo licencia 
 * La aplicación cuenta con integración continua, actualmente tiene una cobertura de código del 87% y se genera diaramente un apk
 ![integración continua uhabits](https://1drv.ms/i/s!AvipORpLboOsgoBdj6tRGRoS_jN5mg)
 
-###Funcionalidades
+### Funcionalidades
 Las funcionalidades que se encontraron en la aplicación después de realizar una navegación por la misma fueron: 
 	* Crear habito
 		* crear recordatorio / frecuencia del habito

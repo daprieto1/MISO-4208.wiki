@@ -1,6 +1,6 @@
 # [K-9 Mail](https://github.com/k9mail/k-9)
 
-Es cliente de correo electrónico (email)  open-source para Android.
+Es cliente de correo electrónico gratuito y de código abierto para Android.
 
 ## Detalle técnico
 
@@ -39,3 +39,35 @@ La estructura general de K9 es:
   * android.permission.WRITE_EXTERNAL_STORAGE
 
 ### Funcionalidades
+Las funcionalidades que se encontraron en la aplicación después de realizar una navegación por la misma
+
+* Importar Ajustes:  Cuando se instala se puede tomar configuración previamente guardada.
+* Configurar cuenta de correo.
+  * Manual: Se deben ingresar todos los datos del servidor entrante y saliente.
+  * Automática.
+* Navegar por carpetas.
+* Redactar Correo.
+  * Adjuntar archivos.
+  * Confirmación de Lectura.
+  * Guardar como borrardor.
+  * Descartar.
+* Búsqueda.
+* Administrar Cuenta.
+* Eliminar Cuenta.
+* Configuración global.
+* Acciones con correos:
+  * Leer.
+  * Borrar.
+  * Archivar.
+  * Responder o Responder a todos.
+  * Copiar.
+  * Mover.
+  * Reenviar.
+  * Volver a Enviar.
+  
+
+
+
+
+
+

@@ -1,3 +1,11 @@
+# 18 de Febrero 
+* Cada miembro del equipo presentó el análisis realizado de la aplicación que tenía asignada 
+* Cada integrante del equipo se compromete a documentar el análisis de la aplicación en la wiki
+* Definición de actividades de cada uno de los integrantes del equipo hasta la siguiente reunión
+   * Paula: Definición de JSON de entrada y script de salida de la aplicación 
+   * Diego: Definición de arquitectura de la herramienta de automatización
+   * Alfonso: Pruebas sobre Dolibarr con Google Lighthouse
+
 # 17 de Febrero 
 * Refinamiento de la estratégia de pruebas usando los comentarios recibidos a través de padlet
 * Definición de actividades de cada uno de los integrantes del equipo 

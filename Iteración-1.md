@@ -1,4 +1,3 @@
-
 # Estrategía de Pruebas
 
 ## Objetivos
@@ -47,4 +46,31 @@ Dentro de los tipos de pruebas que realizaremos dentro de este módulo se encuen
 * Total de horas invertidas en la iteración 1 54 horas.
 * 100 dolares en Amazon (free tier) 
 * Máquinas personales de los integrantes del equipo
+
+
+
+# Ejecución de la Estrategía de Pruebas
+
+Hojas a parte
+## Definición de cada una de las aplicaciones 
+### uHabits
+### Dolibarr
+### K 9 Mail
+documentar arquitectura
+casos de uso 
+seleccionar casos de uso a evalular
+
+Arquitectura de la aplicación de automatización  (Diego) 
+MVP
+
+(Paula)
+Mostrar JSON de entrada 
+Mostrar scripts salida 
+Cypress
+NightWatch 
+webdriverIO
+
+
+(Alfonso)
+* Medir, evaluar y analizar la aplicación web con Google Lighthouse 
 

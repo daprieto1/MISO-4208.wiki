@@ -9,7 +9,7 @@ Aplicación móvil que ayuda a las personas a crear y mantener sus hábitos.
 
 ### Funcionalidades
 Las funcionalidades que se encontraron en la aplicación después de realizar una navegación por la misma 
-* Crear hábito
+  * Crear hábito
   * Crear recordatorio / frecuencia del hábito
   * Eliminar uno o varios hábitos
   * Listar hábitos configurados

@@ -42,15 +42,15 @@ Las funcionalidades que se encontraron en la aplicación después de realizar un
       * Por puntaje
 Algunas pantallas capturadas en el proceso de análisis de la aplicación
 ![CreateEditHabit](https://github.com/daprieto1/MISO-4208/blob/master/WikiImages/LoopHabitTraker/CreateEditHabit.png)
-![DeleteHabit](https://github.com/daprieto1/MISO-4208/blob/master/WikiImages/LoopHabitTraker/DeleteHabit.png
-![ExportDataHabit](https://github.com/daprieto1/MISO-4208/blob/master/WikiImages/LoopHabitTraker/ExportDataHabit.png
-![HabitHistory](https://github.com/daprieto1/MISO-4208/blob/master/WikiImages/LoopHabitTraker/HabitHistory.png
-![HabitStrength](https://github.com/daprieto1/MISO-4208/blob/master/WikiImages/LoopHabitTraker/HabitStrength.png
-![HideArchivedOrCompleted](https://github.com/daprieto1/MISO-4208/blob/master/WikiImages/LoopHabitTraker/HideArchivedOrCompleted.png
-![ListHabits](https://github.com/daprieto1/MISO-4208/blob/master/WikiImages/LoopHabitTraker/ListHabits.png
-![MultipleSelection](https://github.com/daprieto1/MISO-4208/blob/master/WikiImages/LoopHabitTraker/MultipleSelection.png
-![SortHabits](https://github.com/daprieto1/MISO-4208/blob/master/WikiImages/LoopHabitTraker/SortHabits.png
-![UpdateColor](https://github.com/daprieto1/MISO-4208/blob/master/WikiImages/LoopHabitTraker/UpdateColor.png
+![DeleteHabit](https://github.com/daprieto1/MISO-4208/blob/master/WikiImages/LoopHabitTraker/DeleteHabit.png)
+![ExportDataHabit](https://github.com/daprieto1/MISO-4208/blob/master/WikiImages/LoopHabitTraker/ExportDataHabit.png)
+![HabitHistory](https://github.com/daprieto1/MISO-4208/blob/master/WikiImages/LoopHabitTraker/HabitHistory.png)
+![HabitStrength](https://github.com/daprieto1/MISO-4208/blob/master/WikiImages/LoopHabitTraker/HabitStrength.png)
+![HideArchivedOrCompleted](https://github.com/daprieto1/MISO-4208/blob/master/WikiImages/LoopHabitTraker/HideArchivedOrCompleted.png)
+![ListHabits](https://github.com/daprieto1/MISO-4208/blob/master/WikiImages/LoopHabitTraker/ListHabits.png)
+![MultipleSelection](https://github.com/daprieto1/MISO-4208/blob/master/WikiImages/LoopHabitTraker/MultipleSelection.png)
+![SortHabits](https://github.com/daprieto1/MISO-4208/blob/master/WikiImages/LoopHabitTraker/SortHabits.png)
+![UpdateColor](https://github.com/daprieto1/MISO-4208/blob/master/WikiImages/LoopHabitTraker/UpdateColor.png)
 
 Los casos de uso que se van a automatizar por medio de la herramienta de automatización son:
   * Crear hábito (nombre, recordatorio, frecuencia, color, pregunta  y repetición)

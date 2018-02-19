@@ -97,29 +97,37 @@ Los casos de uso probables a realizares pruebas automáticas son:
 ![k9mail-conf-cuenta-p6](https://github.com/daprieto1/MISO-4208/blob/master/WikiImages/K-9Mail/ExploracionApp/k9mail-conf-cuenta-p6.jpg)
 
 * Vista de cuentas:
+
 ![k9mail-vista-cuentas](https://github.com/daprieto1/MISO-4208/blob/master/WikiImages/K-9Mail/ExploracionApp/k9mail-vista-cuentas.jpg)
 
 * Redactar correo:
+
 ![k9mail-redactar-p1](https://github.com/daprieto1/MISO-4208/blob/master/WikiImages/K-9Mail/ExploracionApp/k9mail-redactar-p1.jpg)
 ![k9mail-redactar-p2](https://github.com/daprieto1/MISO-4208/blob/master/WikiImages/K-9Mail/ExploracionApp/k9mail-redactar-p2.jpg)
 ![k9mail-redactar-p3](https://github.com/daprieto1/MISO-4208/blob/master/WikiImages/K-9Mail/ExploracionApp/k9mail-redactar-p3.jpg)
 ![k9mail-redactar-p4](https://github.com/daprieto1/MISO-4208/blob/master/WikiImages/K-9Mail/ExploracionApp/k9mail-redactar-p4.jpg)
 
 * Acciones correo:
+
 ![k9mail-acciones-correo](https://github.com/daprieto1/MISO-4208/blob/master/WikiImages/K-9Mail/ExploracionApp/k9mail-acciones-correo.jpg)
 
-* Busqueda:
+* Búsqueda:
+
 ![k9mail-busqueda](https://github.com/daprieto1/MISO-4208/blob/master/WikiImages/K-9Mail/ExploracionApp/k9mail-busqueda.jpg)
 
 * Ordenar vista correos:
+
 ![k9mail-ordenar-vista](https://github.com/daprieto1/MISO-4208/blob/master/WikiImages/K-9Mail/ExploracionApp/k9mail-ordenar-vista.jpg)
 
 * Carpetas de una cuenta:
+
 ![k9mail-carpetas-cuenta](https://github.com/daprieto1/MISO-4208/blob/master/WikiImages/K-9Mail/ExploracionApp/k9mail-carpetas-cuenta.jpg)
 
 * Configurar carpeta:
+
 ![k9mail-config-carpeta](https://github.com/daprieto1/MISO-4208/blob/master/WikiImages/K-9Mail/ExploracionApp/k9mail-config-carpeta.jpg)
 
 * Abrir o guarda archivo adjunto:
+
 ![k9mail-abrir-guardar-adjunto](https://github.com/daprieto1/MISO-4208/blob/master/WikiImages/K-9Mail/ExploracionApp/k9mail-abrir-guardar-adjunto.jpg)
 

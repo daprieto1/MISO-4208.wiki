@@ -5,7 +5,7 @@ Aplicación móvil que ayuda a las personas a crear y mantener sus hábitos.
 * La aplicación se encuentra desarrollada en java para sistemas operativos **Android** 4.0.3 o superiores. 
 * la aplicación es un software libre, se puede modificar y distribuir bajo la licencia GNU General Public License
 * La aplicación cuenta con integración continua. Actualmente tiene una cobertura de código del 87% y se genera diaramente un apk
-![integración continua uhabits](https://1drv.ms/i/s!AvipORpLboOsgoBdj6tRGRoS_jN5mg)
+![integración continua uhabits](https://github.com/daprieto1/MISO-4208/blob/master/WikiImages/LoopHabitTraker/CI.PNG)
 
 ### Funcionalidades
 Las funcionalidades que se encontraron en la aplicación después de realizar una navegación por la misma 
@@ -35,6 +35,7 @@ Las funcionalidades que se encontraron en la aplicación después de realizar un
       * Por nombre 
       * Por color
       * Por puntaje
+GH
 
 Los casos de uso que se van a automatizar por medio de la herramienta de automatización son:
   * Crear hábito (nombre, recordatorio, frecuencia, color, pregunta  y repetición)

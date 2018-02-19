@@ -1,0 +1,23 @@
+# [K-9 Mail](https://github.com/k9mail/k-9)
+
+Es cliente de correo electrónico (email)  open-source para Android.
+
+## Detalle técnico
+
+* La aplicación se encuentra desarrollada en java para sistemas operativos **Android** 4.0.3 o superiores.
+
+### Arquitectura
+La estructura general de K9 es:
+* Modulos:
+  * **k9mail** - Modulo principal que incluye el código para las actividades, notificaciones, interacción con BD, configuración y cifrado. 
+  * **k9mail-library** - Código Back-end para contactar los proveedores de email y de-codificación de correos desde MIME.
+  * **Android-PullToRefresh library** - Librería para implementar listas ‘pull to refresh’
+  * **openpgp-api** - Libreria para interacturar con proveedores de OpenPGP (p.ej. OpenKeychain) 
+  * **HoloColorPicker** - Un selector de color para el tema Holo Android.
+* Core Desing:
+  * **Stores (.mail.store.*)** 
+  * **Transports (.mail.transport.*)** 
+  * **Messages (.mail.Message, .mail.internet.*)**
+  * **MessagingController (.controller.MessagingController)**
+  * **Activities and Fragments (.activity , .fragments)**
+  * **Notifications (.notification)**

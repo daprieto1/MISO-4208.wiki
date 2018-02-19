@@ -83,11 +83,11 @@ Los casos de uso probables a realizares pruebas automáticas son:
 
 
 ### Pantallazos de la exploracion de la App:
-* Pantalla Inicial - Cuando no se ha creado correo:
+* #### Pantalla Inicial - Cuando no se ha creado correo:
 
 ![k9mail-inicio](https://github.com/daprieto1/MISO-4208/blob/master/WikiImages/K-9Mail/ExploracionApp/k9mail-inicio.jpg)
 
-* Configuración cuenta:
+* #### Configuración cuenta:
 
 ![k9mail-conf-cuenta-p1](https://github.com/daprieto1/MISO-4208/blob/master/WikiImages/K-9Mail/ExploracionApp/k9mail-conf-cuenta-p1.jpg)
 ![k9mail-conf-cuenta-p2](https://github.com/daprieto1/MISO-4208/blob/master/WikiImages/K-9Mail/ExploracionApp/k9mail-conf-cuenta-p2.jpg)
@@ -96,38 +96,38 @@ Los casos de uso probables a realizares pruebas automáticas son:
 ![k9mail-conf-cuenta-p5](https://github.com/daprieto1/MISO-4208/blob/master/WikiImages/K-9Mail/ExploracionApp/k9mail-conf-cuenta-p5.jpg)
 ![k9mail-conf-cuenta-p6](https://github.com/daprieto1/MISO-4208/blob/master/WikiImages/K-9Mail/ExploracionApp/k9mail-conf-cuenta-p6.jpg)
 
-* Vista de cuentas:
+* #### Vista de cuentas:
 
 ![k9mail-vista-cuentas](https://github.com/daprieto1/MISO-4208/blob/master/WikiImages/K-9Mail/ExploracionApp/k9mail-vista-cuentas.jpg)
 
-* Redactar correo:
+* #### Redactar correo:
 
 ![k9mail-redactar-p1](https://github.com/daprieto1/MISO-4208/blob/master/WikiImages/K-9Mail/ExploracionApp/k9mail-redactar-p1.jpg)
 ![k9mail-redactar-p2](https://github.com/daprieto1/MISO-4208/blob/master/WikiImages/K-9Mail/ExploracionApp/k9mail-redactar-p2.jpg)
 ![k9mail-redactar-p3](https://github.com/daprieto1/MISO-4208/blob/master/WikiImages/K-9Mail/ExploracionApp/k9mail-redactar-p3.jpg)
 ![k9mail-redactar-p4](https://github.com/daprieto1/MISO-4208/blob/master/WikiImages/K-9Mail/ExploracionApp/k9mail-redactar-p4.jpg)
 
-* Acciones correo:
+* #### Acciones correo:
 
 ![k9mail-acciones-correo](https://github.com/daprieto1/MISO-4208/blob/master/WikiImages/K-9Mail/ExploracionApp/k9mail-acciones-correo.jpg)
 
-* Búsqueda:
+* #### Búsqueda:
 
 ![k9mail-busqueda](https://github.com/daprieto1/MISO-4208/blob/master/WikiImages/K-9Mail/ExploracionApp/k9mail-busqueda.jpg)
 
-* Ordenar vista correos:
+* #### Ordenar vista correos:
 
 ![k9mail-ordenar-vista](https://github.com/daprieto1/MISO-4208/blob/master/WikiImages/K-9Mail/ExploracionApp/k9mail-ordenar-vista.jpg)
 
-* Carpetas de una cuenta:
+* #### Carpetas de una cuenta:
 
 ![k9mail-carpetas-cuenta](https://github.com/daprieto1/MISO-4208/blob/master/WikiImages/K-9Mail/ExploracionApp/k9mail-carpetas-cuenta.jpg)
 
-* Configurar carpeta:
+* #### Configurar carpeta:
 
 ![k9mail-config-carpeta](https://github.com/daprieto1/MISO-4208/blob/master/WikiImages/K-9Mail/ExploracionApp/k9mail-config-carpeta.jpg)
 
-* Abrir o guarda archivo adjunto:
+* #### Abrir o guarda archivo adjunto:
 
 ![k9mail-abrir-guardar-adjunto](https://github.com/daprieto1/MISO-4208/blob/master/WikiImages/K-9Mail/ExploracionApp/k9mail-abrir-guardar-adjunto.jpg)
 

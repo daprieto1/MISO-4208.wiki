@@ -5,6 +5,7 @@ Aplicación móvil que ayuda a las personas a crear y mantener sus hábitos.
 * La aplicación se encuentra desarrollada en java para sistemas operativos **Android** 4.0.3 o superiores. 
 * la aplicación es un software libre, se puede modificar y distribuir bajo la licencia GNU General Public License
 * La aplicación cuenta con integración continua. Actualmente tiene una cobertura de código del 87% y se genera diaramente un apk
+* La arquitectura de la aplicación sigue el patrón Model View Controller [link](https://github.com/iSoron/uhabits)
 ![integración continua uhabits](https://github.com/daprieto1/MISO-4208/blob/master/WikiImages/LoopHabitTraker/CI.PNG)
 * Permisos requeridos por la aplicación
   * android.permission.VIBRATE

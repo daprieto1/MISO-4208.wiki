@@ -57,6 +57,7 @@ Las funcionalidades que se encontraron en la aplicación después de realizar un
 * Configuración global.
 * Acciones con correos:
   * Leer.
+    * Abrir o guardar un archivo adjunto
   * Borrar.
   * Archivar.
   * Responder o Responder a todos.
@@ -64,9 +65,12 @@ Las funcionalidades que se encontraron en la aplicación después de realizar un
   * Mover.
   * Reenviar.
   * Volver a Enviar.
-  
-
-
+  * Añadir estrella.
+* Cargar más correos de los predeterminados.
+* Sincronizar manualmente
+* Ordenar la vista de correos
+* Configuración de carpeta
+* Borrar Mensajes locales de una carpeta.
 
 
 

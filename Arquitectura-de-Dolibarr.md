@@ -24,3 +24,9 @@ La forma habitual y recomendable, además de para otros sistemas operativos, sug
 Solo se usa PHP sin frameworks pesados adicionales.
 
 ## Dependencia de librerias
+
+## Funcionalidades
+
+[Dolibarr Parte 1](https://www.youtube.com/watch?v=YHutzL6_nLc)
+
+

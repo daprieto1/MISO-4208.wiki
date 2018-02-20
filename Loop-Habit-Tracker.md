@@ -41,6 +41,7 @@ Las funcionalidades que se encontraron en la aplicación después de realizar un
       * Por nombre 
       * Por color
       * Por puntaje
+
 Algunas pantallas capturadas en el proceso de análisis de la aplicación
 ![CreateEditHabit](https://github.com/daprieto1/MISO-4208/blob/master/WikiImages/LoopHabitTraker/CreateEditHabit.png)
 ![DeleteHabit](https://github.com/daprieto1/MISO-4208/blob/master/WikiImages/LoopHabitTraker/DeleteHabit.png)

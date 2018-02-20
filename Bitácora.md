@@ -1,3 +1,8 @@
+# 19 de Febrero 
+* Revisión del MVP de la herramienta de automatización creado por Diego. La herraienta es capaz de generar un archivo para cypress a partir de un JSON definido
+* Paula debe generar un JSON de entrada valido para ser probado por la herramienta de automatización
+* Alfonso continua trabajando en el proceso de análisis de la herramienta web con Google Ligthhouse
+
 # 18 de Febrero 
 * Cada miembro del equipo presentó el análisis realizado de la aplicación que tenía asignada 
 * Cada integrante del equipo se compromete a documentar el análisis de la aplicación en la wiki

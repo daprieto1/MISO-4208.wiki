@@ -1,5 +1,9 @@
 # Estrategía de Pruebas
 
+## Presentación
+
+[Presentación en Google Drive](https://docs.google.com/presentation/d/17EqmWjxbuuRF0_cJMjkdnq16r9qjv1sTNYPClT6ISZ4/edit?usp=sharing)
+
 ## Objetivos
 
 * Documentar la arquitectura de las aplicaciones:

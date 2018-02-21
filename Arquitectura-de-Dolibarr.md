@@ -23,9 +23,27 @@ La forma habitual y recomendable, además de para otros sistemas operativos, sug
 
 Solo se usa PHP sin frameworks pesados adicionales.
 
-## Dependencia de librerias
-
 ## Funcionalidades
+
+* Tablero página de inicio
+* Gestión de Usuarios
+* Gestión de Productos/Servicios
+* Gestión Financiera
+* Gestión Comercial
+* Gestión de Proyectos
+* Seguimiento de Terceros(CRM)
+* Gestión de Terceros
+* Terminal Punto de Venta (TPV)
+* Gestión de Contratos
+* Gestión Documental
+* Gestión intervenciones
+* Recursos Humanos
+* Gestión de Registro y Agenda
+* Administración del Sistema
+
+## Exploración de funcionalidades
+
+Se creó una instancia **Cloud** de Dolibarr, sobre la cual se realizo la exploración de funcionalidades y como evidencia se adjunta un vídeo explicando el alcance explorado.
 
 [Dolibarr Parte 1](https://www.youtube.com/watch?v=YHutzL6_nLc)
 

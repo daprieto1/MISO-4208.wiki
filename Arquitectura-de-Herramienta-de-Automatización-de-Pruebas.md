@@ -2,8 +2,8 @@
 
 ## Objetivo
 
-* Crear un solo archivo de configuración para automatizar pruebas sobre multiples frameworks y aprovechar lo mejor de cada uno de ellos.
-* Contar con un middleware que permita adaptar la filosofía "Write Once Run Everywere" para los frameworks que usamos de puruebas automáticas.
+* Crear un solo archivo de configuración para automatizar pruebas sobre múltiples frameworks y aprovechar lo mejor de cada uno de ellos.
+* Contar con un middleware que permita adaptar la filosofía "Write Once Run Everywere" para los frameworks que usamos de pruebas automáticas.
 
 ## Diagrama de Casos de Uso
 

@@ -41,6 +41,7 @@ Las funcionalidades que se encontraron en la aplicación después de realizar un
       * Por nombre 
       * Por color
       * Por puntaje
+  * Generación de widgets con la información del estado del hábito
 
 Algunas pantallas capturadas en el proceso de análisis de la aplicación
 ![CreateEditHabit](https://github.com/daprieto1/MISO-4208/blob/master/WikiImages/LoopHabitTraker/CreateEditHabit.png)
@@ -61,4 +62,5 @@ Los casos de uso que se van a automatizar por medio de la herramienta de automat
   * Visualizar que días se logró realizar el hábito 
   * Visualizar frecuencia del hábito
   * Visualizar en que periodo de tiempo el hábito fue más fuerte 
+  * Generación de widgets con la información del estado del hábito
 

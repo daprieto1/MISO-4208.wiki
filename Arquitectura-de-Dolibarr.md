@@ -47,4 +47,13 @@ Se creó una instancia **Cloud** de Dolibarr, sobre la cual se realizo la explor
 
 [Dolibarr Parte 1](https://www.youtube.com/watch?v=YHutzL6_nLc)
 
+## Casos de uso a automatizar
+
+* Login correcto
+* Login incorrecto
+* Creación de usuario
+* Edición de usuario
+* Creación de grupo
+* Edición de grupo (Añadir un usuario a un grupo)
+
 

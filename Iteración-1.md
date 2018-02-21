@@ -39,7 +39,7 @@ Dentro de los tipos de pruebas que realizaremos dentro de este módulo se encuen
 * Instalar los APK's en los dispositivos propios de los miembros del equipo.
 
 ## Presupuesto 
-* Se cuenta con un equipo de ingenieros los cuales cuentan con una disponibilidad semanal de 9 horas para la implementación del proyecto. Estas horas estarán distribuidades de la siguiente manera:
+* Se cuenta con un equipo de ingenieros los cuales cuentan con una disponibilidad semanal de 9 horas para la implementación del proyecto. Estas horas estarán distribuidas de la siguiente manera:
    * 3 horas de capacitación semanal de cada uno de los integrantes del equipo 
    * 1 horas de planeación 
    * 5 horas realizando la ejecución de las actividades planeadas   

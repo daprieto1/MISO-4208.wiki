@@ -53,8 +53,17 @@ Dentro de los tipos de pruebas que realizaremos dentro de este módulo se encuen
 
 
 ## Definición de cada una de las aplicaciones 
+
 ### uHabits
+
+
+[Arquitectura uHabits](https://github.com/daprieto1/MISO-4208/wiki/Loop-Habit-Tracker)
+
 ### Dolibarr
+
+[Arquitectura Dolibarr](https://github.com/daprieto1/MISO-4208/wiki/Arquitectura-de-Dolibarr)
+
 ### K 9 Mail
 
+[Arquitectura K9 Mail](https://github.com/daprieto1/MISO-4208/wiki/K-9-Mail)
 

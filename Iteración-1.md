@@ -56,7 +56,6 @@ Dentro de los tipos de pruebas que realizaremos dentro de este módulo se encuen
 
 ### uHabits
 
-
 [Arquitectura uHabits](https://github.com/daprieto1/MISO-4208/wiki/Loop-Habit-Tracker)
 
 ### Dolibarr
@@ -66,4 +65,10 @@ Dentro de los tipos de pruebas que realizaremos dentro de este módulo se encuen
 ### K 9 Mail
 
 [Arquitectura K9 Mail](https://github.com/daprieto1/MISO-4208/wiki/K-9-Mail)
+
+## Conclusiones de la presentación
+
+* Soportar N proveedores sin depender del JSON para generar N archivos de salida apartir de un solo archivo de entrada.
+* En la herramienta mostrar los resultados de las pruebas ejecutadas.
+* Generar interfaz gráfica para la visualización de los reportes de las pruebas ejecutadas. También es posible generar un reporte HTML al estílo GoogleLighthouse.
 

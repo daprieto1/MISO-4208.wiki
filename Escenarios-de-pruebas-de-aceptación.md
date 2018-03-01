@@ -13,7 +13,7 @@ Scenario: The user can create new a habit
     Then the user can see the new habit in the app
 
     Examples:
-        |name|question|
-        |read|Did you read in the morning?|
+        |name     |question                                   |
+        |read     |Did you read in the morning?               |
         |breakfast|Did you take your breakfast in the morning?|
 ```

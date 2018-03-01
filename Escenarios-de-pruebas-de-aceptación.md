@@ -1,7 +1,7 @@
 # Escenarios de pruebas de aceptación
 
 ## UHabit
-
+```
 **Feature:** Create new habit
     AS an user I WANT to create a new habit FOR track my progress in different activities.
 
@@ -16,3 +16,4 @@
         |name|question|
         |read|Did you read in the morning?|
         |breakfast|Did you take your breakfast in the morning?|
+```

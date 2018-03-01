@@ -6,9 +6,13 @@
     AS an user I WANT to create a new habit FOR track my progress in different activities.
 
 **Scenario:** The user can create new a habit
+
     **Given** The user is in the home of the app
+
     **When** He press the create a new habit button
+
     **And** fill the form with <name> and <question>
+
     **Then** the user can see the new habit in the app
 
     **Examples:**

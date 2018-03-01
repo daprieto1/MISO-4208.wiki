@@ -1,3 +1,8 @@
+# 28 de Febrero 
+* Generación de escenarios de pruebas de aceptación usando **Gherkin**
+* Se definieron escenarios de pruebas para cada una de las aplicaciones.
+* Se generaron compromisos para completar el resto de escenarios. Paula UHabits, K9 Mail Alfonso y Dolibarr Diego
+
 # 19 de Febrero 
 * Revisión del MVP de la herramienta de automatización creado por Diego. La herraienta es capaz de generar un archivo para cypress a partir de un JSON definido
 * Paula debe generar un JSON de entrada valido para ser probado por la herramienta de automatización

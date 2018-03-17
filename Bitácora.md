@@ -2,7 +2,7 @@
 * Estrategia de pruebas sprint 2
 * Pruebas automatizadas con Calabash sobre k9 Mail -> Alfonso
 * Pruebas automatizadas con Calabash sobre UHabbit -> Paula
-* 
+* Reportes sobre herramienta de automatización de Pruebas -> Diego
 
 # 28 de Febrero 
 * Generación de escenarios de pruebas de aceptación usando **Gherkin**

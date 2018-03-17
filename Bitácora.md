@@ -1,3 +1,9 @@
+# 17 de Marzo
+* Estrategia de pruebas sprint 2
+* Pruebas automatizadas con Calabash sobre k9 Mail -> Alfonso
+* Pruebas automatizadas con Calabash sobre UHabbit -> Paula
+* 
+
 # 28 de Febrero 
 * Generación de escenarios de pruebas de aceptación usando **Gherkin**
 * Se definieron escenarios de pruebas para cada una de las aplicaciones.

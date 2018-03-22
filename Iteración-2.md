@@ -39,7 +39,6 @@ Máquinas personales de los integrantes del equipo
    * Dentro de los tipos de pruebas que realizaremos dentro de este módulo se encuentran:
        * Funcional: Probando los casos de uso seleccionados.
        * Automatizadas: Se ejecutarán pruebas automatizadas sobre algunos casos de uso de las apliaciones.
-            * Dolibar:  se va a automatizar ______________________
             * UHabit y k9 Mail:  se realizará una prueba de RandomTesting usando un monkey testing de Android con ejecuciones aleatorias.
 
 **Nivel de Aceptación**
@@ -47,4 +46,7 @@ Máquinas personales de los integrantes del equipo
         * Para las aplicaciones móviles se escribirán escenarios de pruebas auto-documentados para los [casos de aceptación](https://github.com/daprieto1/MISO-4208/wiki/Escenarios-de-pruebas-de-aceptaci%C3%B3n) usando Gherkin y Calabash para su ejecución
         * Para la aplicación web se escribirán escenarios de pruebas auto-documentados para los [casos de aceptación](https://github.com/daprieto1/MISO-4208/wiki/Escenarios-de-pruebas-de-aceptaci%C3%B3n) usando Gherkin y Cucumber para su ejecución
 
-
+## Conclusiones de la presentación
+* Incluir random testing en la herramienta de automatización como un módulo adicional.
+* Publicar issues en Github, puede ser parte de la estrategia de pruebas o puede hacerse desde la herramienta de automatización
+* Crear un editor de Gherkin para editar pruebas escritas en Gherkin que serán ejecutas en Calabash

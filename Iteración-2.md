@@ -50,4 +50,5 @@ Máquinas personales de los integrantes del equipo
 * Incluir random testing en la herramienta de automatización como un módulo adicional.
 * Publicar issues en Github, puede ser parte de la estrategia de pruebas o puede hacerse desde la herramienta de automatización
 * Crear un editor de Gherkin para editar pruebas escritas en Gherkin que serán ejecutas en Calabash
+* Crear un editor de random testing para aplicaciones mobiles.
 * Por debajo de 1 Millón de pruebas de un monkey y solo 1 ejecución es muy poco para tener resultados relevantes.

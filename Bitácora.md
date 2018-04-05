@@ -1,3 +1,8 @@
+# 4 Abril
+* Alfonso va a continuar la aplicación de generación de comando de random testing
+* Alfonso va a avanzar en la ejecución automática de random testing
+* Paula y Diego van a comenzar una aplicación de control sobre Mdroid para mutate testing
+
 # 17 de Marzo
 * Estrategia de pruebas sprint 2
 * Pruebas automatizadas con Calabash sobre k9 Mail -> Alfonso

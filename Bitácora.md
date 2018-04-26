@@ -1,3 +1,10 @@
+# 25 Abril
+* Presentación de la iteración 3 
+* Para la iteración 4:
+    * Servicio de colas para permitir programar ejecuciones de monkey testing y mutode
+    * Permitir tener N servidores Node y balancear el trabajo en cada uno de los servidores.
+    * En Mutode, permitir la descarga del log de ejecución
+
 # 4 Abril
 * Alfonso va a continuar la aplicación de generación de comando de random testing
 * Alfonso va a avanzar en la ejecución automática de random testing
